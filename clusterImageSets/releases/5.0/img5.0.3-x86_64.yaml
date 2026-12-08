@@ -2,7 +2,7 @@ apiVersion: hive.openshift.io/v1
 kind: ClusterImageSet
 metadata:
   labels:
-    channel: fast
+    channel: stable
     releaseTag: 5.0.3-x86_64
     visible: 'false'
   name: img5.0.3-x86-64-appsub
