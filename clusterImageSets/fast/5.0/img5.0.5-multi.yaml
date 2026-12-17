@@ -4,7 +4,7 @@ metadata:
   labels:
     channel: fast
     releaseTag: 5.0.5-multi
-    visible: 'true'
+    visible: 'false'
   name: img5.0.5-multi-appsub
 spec:
   releaseImage: quay.io/openshift-release-dev/ocp-release@sha256:03fb5c102ca34312a3ebf4417b6e7cd6ba95aa9a95a6dbc6c247ff4f998e3fd0
