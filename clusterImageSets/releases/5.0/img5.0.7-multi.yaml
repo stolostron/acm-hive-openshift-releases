@@ -1,0 +1,11 @@
+---
+apiVersion: hive.openshift.io/v1
+kind: ClusterImageSet
+metadata:
+  name: img5.0.7-multi-appsub
+  labels:
+    channel: candidate
+    visible: "false"
+    releaseTag: 5.0.7-multi
+spec:
+  releaseImage: quay.io/openshift-release-dev/ocp-release@sha256:aa31e45c06c76ab72142773742be4f73b198b3423cfeb35077ebab2e24a4ec48
